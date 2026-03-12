@@ -1,0 +1,11 @@
+pyproject.toml
+my_container_function.egg-info/PKG-INFO
+my_container_function.egg-info/SOURCES.txt
+my_container_function.egg-info/dependency_links.txt
+my_container_function.egg-info/top_level.txt
+myproject/__init__.py
+myproject/__main__.py
+myproject/airelabs.py
+myproject/model.py
+tests/test_main.py
+tests/test_model.py

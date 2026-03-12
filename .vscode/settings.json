@@ -1,0 +1,12 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["**/hook-input*.json", "**/input*.json"],
+      "url": "https://airelabs.studio/schemas/v1/airelabs.v1.HookInput.jsonschema.strict.bundle.json"
+    },
+    {
+      "fileMatch": ["**/hook-output*.json", "**/output*.json"],
+      "url": "https://airelabs.studio/schemas/v1/airelabs.v1.HookOutput.jsonschema.strict.bundle.json"
+    }
+  ]
+}
